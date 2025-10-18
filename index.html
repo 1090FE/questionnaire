@@ -87,7 +87,7 @@
     <section>
         <h2>Input Member Response</h2>
         <form id="questionnaireForm">
-            <label>1. Have you seen our current event/promotion in our store (Produce Sale)?</label>
+            <label>1. Have you seen our upcoming event/promotion in our store (Produce Sale)?</label>
             <input type="radio" name="q1" value="yes" id="q1yes"> Yes
             <input type="radio" name="q1" value="no" id="q1no"> No<br><br>
 
@@ -98,12 +98,13 @@
                 <input type="checkbox" name="channels" value="email"> Email<br>
                 <input type="checkbox" name="channels" value="facebook"> Facebook or Social Media<br>
                 <input type="checkbox" name="channels" value="banner"> Banner/Streamer<br>
+                <input type="checkbox" name="channels" value="employee"> Employee<br>
             </div><br>
 
-            <label>3. What do you expect or want to see in Landers during our event?</label>
+            <label>3. What do you expect or want to see at Landers in the upcoming event?</label>
             <textarea name="q3" rows="3" placeholder="Enter response..."></textarea><br><br>
 
-            <label>4. What items or products are you most excited to buy during our event?</label>
+            <label>4. What items or products are you most excited to buy in the upcoming event?</label>
             <textarea name="q4" rows="3" placeholder="Enter response..."></textarea><br><br>
 
             <label>5. Are you satisfied or happy with your purchase today?</label>
@@ -155,7 +156,7 @@
             const summary = {
                 total: responses.length,
                 q1: { yes: 0, no: 0 },
-                channels: { sms: 0, viber: 0, email: 0, facebook: 0, banner: 0 },
+                channels: { sms: 0, viber: 0, email: 0, facebook: 0, banner: 0, employee: 0 },
                 totalChannelSelections: 0, // New: Total selections across all channels
                 q3Expectations: new Map(), // For frequency count
                 q4Excited: new Map(),
@@ -423,4 +424,3 @@
     </script>
 </body>
 </html>
-
